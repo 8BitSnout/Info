@@ -102,11 +102,6 @@ body {
   color: #0d0c12;
 }
 
-.badge-sfw {
-  background: var(--accent-3);
-  color: #0d0c12;
-}
-
 .hero h1 {
   font-family: 'Silkscreen', monospace;
   font-size: clamp(1.6rem, 5vw, 2.35rem);
